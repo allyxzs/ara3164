@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3164 · Publishing Checklist with Credits</title>
+<meta name="description" content="Check every step and credit before you hit publish.">
+<style>:root{--bg:#22102e;--a1:#e879f9;--a2:#38bdf8;--ink:#fdf4ff;--paper:#341a47}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--a2)}header{padding:2rem 1rem 1rem;text-align:center;background:radial-gradient(60rem 20rem at 50% -5rem,var(--paper),transparent)}
+.icon{font-size:3rem}.kicker{letter-spacing:.18em;text-transform:uppercase;color:var(--a1);font-weight:700;font-size:.8rem}
+h1{margin:.2rem 0;font-size:clamp(1.6rem,5vw,2.6rem);overflow-wrap:break-word}.tag{color:var(--a1);font-weight:600}
+main{max-width:62rem;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+section{background:var(--paper);border:1px solid color-mix(in srgb,var(--a1) 35%,transparent);border-radius:1rem;padding:1rem 1.2rem;min-width:0}
+button{background:var(--a1);color:#111;border:0;border-radius:.6rem;padding:.5rem .9rem;font-weight:700;cursor:pointer;margin:.2rem}
+button:hover{filter:brightness(1.1)}button.ghost{background:transparent;color:var(--a1);border:1px solid var(--a1)}
+input,textarea,select{width:100%;padding:.55rem;border-radius:.5rem;border:1px solid var(--a2);background:var(--bg);color:var(--ink);margin:.3rem 0}
+label{display:block;margin:.4rem 0}input[type=range],input[type=number],input[type=checkbox],input[type=radio],input[type=color]{width:auto}
+.langbar{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}.langbar button[aria-pressed=true]{outline:3px solid var(--a2)}
+.big{font-size:1.35rem;font-weight:700}.mono{font-family:ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.bar{display:block;height:1rem;background:var(--bg);border-radius:1rem;overflow:hidden;flex:1}.bar>span{display:block;height:100%;background:var(--a1)}
+.row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.row>*{min-width:0}
+.grid2{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr))}
+.card{border:1px solid color-mix(in srgb,var(--a2) 45%,transparent);border-radius:.8rem;padding:.7rem .9rem;margin:.5rem 0}
+.chip{display:inline-block;border:1px solid var(--a1);color:var(--a1);border-radius:2rem;padding:.05rem .6rem;margin:.15rem;font-size:.85rem}
+.ok{color:#4ade80}.warn{color:#fbbf24}.err{color:#f87171}
+ul.clean{list-style:none;padding:0}ul.clean li{padding:.35rem 0;border-top:1px dashed color-mix(in srgb,var(--a1) 40%,transparent)}
+table{border-collapse:collapse;max-width:100%}td,th{padding:.3rem .6rem;border:1px solid var(--a2);overflow-wrap:anywhere}
+.diff-add{background:rgba(74,222,128,.18)}.diff-del{background:rgba(248,113,113,.18)}
+footer{text-align:center;padding:1.5rem 1rem;opacity:.9}
+body[data-layout=scroll] main{max-width:44rem}body[data-layout=dashboard] main{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+body[data-layout=casefile] section{border-left:.5rem solid var(--a1);border-radius:.3rem}
+body[data-layout=timeline] section{border-radius:0 1.5rem 0 1.5rem}
+body[data-layout=steps] section{border-top:.5rem solid var(--a2)}
+</style>
+</head>
+<body data-layout="scroll">
+<header>
+<div class="icon" aria-hidden="true">✅ ✍️</div>
+<p class="kicker">ARA 3164 · 31xx · <span id="groupName"></span></p>
+<h1 id="agentName"></h1>
+<p class="tag" id="tagline"></p>
+<nav class="langbar" aria-label="Language">
+<button data-lang="en">English</button><button data-lang="pt">Português</button><button data-lang="es">Español</button>
+</nav>
+</header>
+<main>
+<section aria-labelledby="toolTitle"><h2 id="toolTitle"></h2><p id="toolDesc"></p><div id="tool" data-tool="ara3164"></div></section>
+<section aria-labelledby="tipsTitle"><h2 id="tipsTitle"></h2><ul class="clean" id="tips"></ul></section>
+<section aria-labelledby="notesTitle"><h2 id="notesTitle"></h2><textarea id="notes" rows="4"></textarea><p id="saved" aria-live="polite"></p></section>
+</main>
+<footer><p id="privacy"></p><p><a id="hubLink" href="https://github.com/allyxzs/ara3199"></a></p></footer>
+<script id="agent-data" type="application/json">{"repo": "ara3164", "num": 3164, "ui": {"en": {"tool": "Tool", "tips": "Field tips", "notes": "My notes", "notesPh": "Write notes — saved only in this browser…", "saved": "Saved locally", "language": "Language", "privacy": "Local-first: your data, notes and language preference live only in this browser (localStorage). No account, no tracking, nothing is sent anywhere.", "hub": "Family hub"}, "pt": {"tool": "Ferramenta", "tips": "Dicas de campo", "notes": "Minhas notas", "notesPh": "Escreva notas — salvas só neste navegador…", "saved": "Salvo localmente", "language": "Idioma", "privacy": "Local-first: seus dados, notas e preferência de idioma vivem só neste navegador (localStorage). Sem conta, sem rastreamento, nada é enviado a lugar algum.", "hub": "Hub da família"}, "es": {"tool": "Herramienta", "tips": "Consejos de campo", "notes": "Mis notas", "notesPh": "Escribe notas — guardadas solo en este navegador…", "saved": "Guardado localmente", "language": "Idioma", "privacy": "Local-first: tus datos, notas y preferencia de idioma viven solo en este navegador (localStorage). Sin cuenta, sin rastreo, nada se envía a ningún sitio.", "hub": "Centro de la familia"}}, "name": {"en": "Publishing Checklist with Credits", "pt": "Checklist de Publicação com Créditos", "es": "Lista de Publicación con Créditos"}, "tagline": {"en": "Check every step and credit before you hit publish.", "pt": "Confira cada passo e crédito antes de publicar.", "es": "Comprueba cada paso y crédito antes de publicar."}, "group": {"en": "Content", "pt": "Conteúdo", "es": "Contenido"}, "tips": {"en": ["Plan a week ahead, not a day at a time.", "Reuse one good idea in several formats before chasing new ones.", "Write credits down while you create, not after publishing."], "pt": ["Planeje a semana, não um dia de cada vez.", "Reaproveite uma boa ideia em vários formatos antes de caçar ideias novas.", "Anote os créditos enquanto cria, não depois de publicar."], "es": ["Planifica la semana, no un día cada vez.", "Reutiliza una buena idea en varios formatos antes de buscar ideas nuevas.", "Anota los créditos mientras creas, no después de publicar."]}, "toolTitle": {"en": "Publishing checklist with credits", "pt": "Checklist de publicação com créditos", "es": "Lista de publicación con créditos"}, "toolDesc": {"en": "Check off publishing steps and build a formatted credits block to copy.", "pt": "Marque etapas de publicação e monte um bloco de créditos formatado para copiar.", "es": "Marca pasos de publicación y crea un bloque de créditos formateado para copiar."}, "toolJs": "\nconst STR={\nen:{progress:\"done\",newItem:\"New checklist item\",add:\"Add item\",remove:\"Remove\",reset:\"Uncheck all\",credits:\"Credits\",photo:\"Photo / image\",text:\"Text\",editing:\"Editing\",sources:\"Sources\",copy:\"Copy credits\",copied:\"Copied!\",items:[\"Proofread the text\",\"Image ready\",\"Alt text written\",\"Credits filled in\",\"Links checked\",\"Hashtags added\",\"Posting time chosen\"]},\npt:{progress:\"concluído\",newItem:\"Novo item do checklist\",add:\"Adicionar item\",remove:\"Remover\",reset:\"Desmarcar tudo\",credits:\"Créditos\",photo:\"Foto / imagem\",text:\"Texto\",editing:\"Edição\",sources:\"Fontes\",copy:\"Copiar créditos\",copied:\"Copiado!\",items:[\"Revisão do texto\",\"Imagem pronta\",\"Texto alternativo escrito\",\"Créditos preenchidos\",\"Links conferidos\",\"Hashtags adicionadas\",\"Horário de postagem escolhido\"]},\nes:{progress:\"completado\",newItem:\"Nuevo elemento de la lista\",add:\"Añadir elemento\",remove:\"Quitar\",reset:\"Desmarcar todo\",credits:\"Créditos\",photo:\"Foto / imagen\",text:\"Texto\",editing:\"Edición\",sources:\"Fuentes\",copy:\"Copiar créditos\",copied:\"¡Copiado!\",items:[\"Revisión del texto\",\"Imagen lista\",\"Texto alternativo escrito\",\"Créditos completados\",\"Enlaces revisados\",\"Hashtags añadidos\",\"Hora de publicación elegida\"]}};\nconst s=STR[lang]||STR.en;\nconst esc=x=>String(x).replace(/[&<>\"']/g,c=>({\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\",\"'\":\"&#39;\"}[c]));\nlet state=null;try{state=JSON.parse(localStorage.getItem(NS+\"state\")||\"null\")}catch(e){}\nif(!state||!Array.isArray(state.items))state={items:s.items.map(t=>({t,done:false})),credits:{photo:\"\",text:\"\",editing:\"\",sources:\"\"}};\nel.innerHTML=`<div class=\"row\"><span class=\"big mono\" id=\"pct\"><\/span><span id=\"cnt\"><\/span>\n<button type=\"button\" class=\"ghost\" id=\"reset\">${s.reset}<\/button><\/div>\n<div class=\"bar\"><span id=\"fill\"><\/span><\/div>\n<ul class=\"clean\" id=\"list\"><\/ul>\n<div class=\"row\"><label>${s.newItem}<input type=\"text\" id=\"new\"><\/label>\n<button type=\"button\" id=\"add\">${s.add}<\/button><\/div>\n<h3>${s.credits}<\/h3>\n<div class=\"grid2\">\n<label>${s.photo}<input type=\"text\" id=\"cr-photo\"><\/label>\n<label>${s.text}<input type=\"text\" id=\"cr-text\"><\/label>\n<label>${s.editing}<input type=\"text\" id=\"cr-editing\"><\/label>\n<label>${s.sources}<input type=\"text\" id=\"cr-sources\"><\/label><\/div>\n<pre class=\"card mono\" id=\"block\" style=\"white-space:pre-wrap\"><\/pre>\n<button type=\"button\" id=\"copy\">${s.copy}<\/button>`;\nconst $=id=>el.querySelector(\"#\"+id);\nfunction save(){localStorage.setItem(NS+\"state\",JSON.stringify(state))}\nfunction creditBlock(){\n const lines=[];\n [[\"photo\",s.photo],[\"text\",s.text],[\"editing\",s.editing],[\"sources\",s.sources]].forEach(([k,label])=>{\n  const v=(state.credits[k]||\"\").trim();if(v)lines.push(label+\": \"+v);\n });\n return lines.length?s.credits+\"\\n\"+lines.join(\"\\n\"):\"\";\n}\nfunction render(){\n const done=state.items.filter(i=>i.done).length,total=state.items.length;\n const pct=total?Math.round(done/total*100):0;\n $(\"pct\").textContent=pct+\"%\";\n $(\"cnt\").textContent=done+\"/\"+total+\" \"+s.progress;\n $(\"fill\").style.width=pct+\"%\";\n $(\"list\").innerHTML=state.items.map((i,idx)=>`<li class=\"card\"><div class=\"row\">\n  <label><input type=\"checkbox\" data-i=\"${idx}\" ${i.done?\"checked\":\"\"}> ${esc(i.t)}<\/label>\n  <button type=\"button\" class=\"ghost\" data-del=\"${idx}\">${s.remove}<\/button><\/div><\/li>`).join(\"\");\n el.querySelectorAll(\"[data-i]\").forEach(c=>c.onchange=()=>{state.items[+c.dataset.i].done=c.checked;save();render()});\n el.querySelectorAll(\"[data-del]\").forEach(b=>b.onclick=()=>{state.items.splice(+b.dataset.del,1);save();render()});\n $(\"block\").textContent=creditBlock();\n}\n[\"photo\",\"text\",\"editing\",\"sources\"].forEach(k=>{\n const inp=$(\"cr-\"+k);inp.value=state.credits[k]||\"\";\n inp.oninput=()=>{state.credits[k]=inp.value;save();$(\"block\").textContent=creditBlock()};\n});\n$(\"add\").onclick=()=>{\n const v=$(\"new\").value.trim();if(!v)return;\n state.items.push({t:v,done:false});$(\"new\").value=\"\";save();render();\n};\n$(\"reset\").onclick=()=>{state.items.forEach(i=>i.done=false);save();render()};\n$(\"copy\").onclick=async()=>{\n const txt=creditBlock();if(!txt)return;\n try{await navigator.clipboard.writeText(txt)}catch(e){\n  const ta=document.createElement(\"textarea\");ta.value=txt;document.body.appendChild(ta);ta.select();\n  try{document.execCommand(\"copy\")}catch(e2){}ta.remove();\n }\n const b=$(\"copy\"),old=b.textContent;b.textContent=s.copied;setTimeout(()=>b.textContent=old,1500);\n};\nrender();\n"}</script>
+<script>
+const DATA=JSON.parse(document.getElementById("agent-data").textContent);
+const NS=DATA.repo+":";
+let lang=localStorage.getItem(NS+"lang")||"en"; if(!DATA.ui[lang])lang="en";
+const $=s=>document.querySelector(s);
+function render(){
+ const t=DATA.ui[lang];document.documentElement.lang={en:"en",pt:"pt-BR",es:"es"}[lang];
+ document.title=`ARA ${DATA.num} · ${DATA.name[lang]}`;
+ $("#agentName").textContent=DATA.name[lang];
+ $("#groupName").textContent=DATA.group[lang];
+ $("#tagline").textContent=DATA.tagline[lang];
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));
+ $("#toolTitle").textContent=t.tool+" · "+DATA.toolTitle[lang];$("#toolDesc").textContent=DATA.toolDesc[lang];
+ $("#tipsTitle").textContent=t.tips;
+ $("#tips").innerHTML=DATA.tips[lang].map(x=>`<li>${x}</li>`).join("");
+ $("#notesTitle").textContent=t.notes;$("#notes").placeholder=t.notesPh;$("#privacy").textContent=t.privacy;
+ $("#hubLink").textContent=t.hub+" · ARA 3199";
+ const el=$("#tool");el.innerHTML="";(new Function("el","t","lang","NS",DATA.toolJs))(el,t,lang,NS);
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem(NS+"lang",lang);render();});
+const notes=$("#notes");notes.value=localStorage.getItem(NS+"notes")||"";
+notes.addEventListener("input",()=>{localStorage.setItem(NS+"notes",notes.value);$("#saved").textContent=DATA.ui[lang].saved+" ✓";});
+render();
+</script>
+</body>
+</html>
